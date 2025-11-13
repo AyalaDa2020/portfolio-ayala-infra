@@ -1,10 +1,27 @@
 # Terraform
 .terraform/
-.terraform.lock.hcl
-*.tfstate
-*.tfstate.*
+terraform.tfstate
+terraform.tfstate.*
 crash.log
+*.tfvars
+*.tfvars.json
 override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+
+# חשוב: כן משאירים את קובץ הנעילה
+!.terraform.lock.hcl
+
+# Build artifacts
+dist/
+build/
+out/
+
+# Node (אם רלוונטי)
+node_modules/
+
+# מערכת/IDE
+.DS_Store
+Thumbs.db
+.vscode/
